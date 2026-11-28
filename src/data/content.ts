@@ -154,6 +154,35 @@ export const projects = [
     screens: ['Portada', 'Planes', 'Formulario', 'Blog'] as string[],
     site: true,
   },
+  {
+    n: '07',
+    title: 'Obsidian Med',
+    category: 'Client App',
+    desc: 'App instalable para un gimnasio en Chile: cobros y pagos en línea, rutinas con imágenes, seguimiento de alumnos, avisos al celular y logros.',
+    tech: ['React', 'TypeScript', 'Supabase'],
+    accent: 'var(--obsidian)',
+    year: '2026',
+    role: 'Full Stack Developer',
+    stack: ['React 18', 'TypeScript', 'Vite', 'PWA', 'Supabase', 'PostgreSQL', 'TUU', 'Cloudflare'],
+    problem:
+      'El gimnasio necesitaba llevar alumnos, pagos y rutinas en un sistema propio, usable desde el celular y sin pagar una mensualidad por una plataforma de terceros.',
+    solution:
+      'Una app web instalable con tres roles. El dueño ve ingresos, cobra, envía avisos y configura planes; los coaches arman rutinas y siguen a sus alumnos; el alumno entrena, ve su progreso y paga desde el celular.',
+    result:
+      'En producción en obsidianmed.cl: el gimnasio gestiona alumnos, cobros y rutinas en un solo lugar, y cada alumno ve cuánto le queda y qué le toca entrenar.',
+    repo: '' as string,
+    demo: 'https://obsidianmed.cl' as string,
+    images: [
+      '/projects/obsidian-1.webp',
+      '/projects/obsidian-2.webp',
+      '/projects/obsidian-3.webp',
+      '/projects/obsidian-4.webp',
+    ] as string[],
+    wip: false,
+    device: 'browser' as 'phone' | 'browser',
+    screens: ['Panel', 'Alumnos', 'Pagos en línea', 'Progreso'] as string[],
+    site: true,
+  },
   // Beast — en pausa: pasará a ser otra app. Para reactivarlo, descomenta este
   // objeto, su item en dict.ts (projects.items, ES y EN) y agrégalo a ORDER en
   // Projects.tsx. Las imágenes beast-*.webp se conservan en public/projects/.
@@ -193,7 +222,7 @@ export const projects = [
 
 /** Real, non-fabricated portfolio signals. No fake client counts or metrics. */
 export const metrics = [
-  { label: 'Projects Built', value: '04', sub: 'Real, built end-to-end' },
+  { label: 'Projects Built', value: '05', sub: 'Real, built end-to-end' },
   { label: 'Focus', value: 'FULL', sub: 'Stack — front to back' },
   { label: 'Since', value: '2026', sub: 'Ingeniería · INACAP' },
   { label: 'Mode', value: 'BUILD', sub: 'Create · Learn · Iterate' },

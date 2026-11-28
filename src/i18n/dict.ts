@@ -236,6 +236,28 @@ export const dict = {
           ],
           learnings: 'Lo más interesante fue el flujo de pago: fijar el monto en el servidor y confirmar por webhook para que el cobro no dependa del cliente, manteniendo precios y contenido editables sin romper ese flujo.',
         },
+        {
+          title: 'Obsidian Med',
+          desc: 'App instalable para un gimnasio en Chile: cobros y pagos en línea, rutinas con imágenes, seguimiento de alumnos, avisos al celular y logros.',
+          role: 'Full Stack Developer',
+          problem: 'El gimnasio necesitaba llevar alumnos, pagos y rutinas en un sistema propio, usable desde el celular y sin pagar una mensualidad por una plataforma de terceros.',
+          solution: 'Una app web instalable con tres roles. El dueño ve ingresos, cobra, envía avisos y configura planes; los coaches arman rutinas y siguen a sus alumnos; el alumno entrena, ve su progreso y paga desde el celular.',
+          result: 'En producción en obsidianmed.cl: el gimnasio gestiona alumnos, cobros y rutinas en un solo lugar, y cada alumno ve cuánto le queda y qué le toca entrenar.',
+          implementation: 'React 18 con TypeScript y Vite, como PWA con service worker y notificaciones push. Supabase (PostgreSQL con seguridad por fila, autenticación, almacenamiento y Edge Functions) y tareas programadas para los avisos. Pagos en línea con TUU: el monto se fija en el servidor y la renovación se aplica solo cuando llega la confirmación firmada. Desplegado en Cloudflare Pages.',
+          features: [
+            'Tres roles: dueño, coach y alumno',
+            'Panel con ingresos, retención y cobros por vencer',
+            'Pago en línea y link de pago de un solo uso',
+            'Rutinas con imágenes y registro de series, pesos y récords',
+            'Racha, misiones, trofeos, habilidades y Top 10 del mes',
+            'Cardio al aire libre con GPS y mapa de músculos trabajados',
+            'Alumnos personalizados: evaluaciones, bitácora y reportes en PDF',
+            'Contratos por plan, ficha de ingreso y firma de tutor para menores',
+            'Avisos push, interesados y pases diarios',
+            'Respaldo en Excel e instalación en el celular',
+          ],
+          learnings: 'Lo más exigente fue que las reglas importantes (quién ve qué, cuánto se cobra y cuándo se renueva) vivieran en la base de datos y el servidor, no en la app.',
+        },
         // Beast — en pausa (ver content.ts). Descomentar junto con su objeto y ORDER.
         /*
         {
@@ -603,6 +625,28 @@ export const dict = {
             'Screens: Home, Plans, Form, Blog',
           ],
           learnings: 'The most interesting part was the payment flow: setting the amount on the server and confirming via webhook so the charge never depends on the client, while keeping prices and content editable without breaking that flow.',
+        },
+        {
+          title: 'Obsidian Med',
+          desc: 'Installable app for a gym in Chile: billing and online payments, illustrated workout routines, member tracking, push notifications and achievements.',
+          role: 'Full Stack Developer',
+          problem: 'The gym needed to manage members, payments and routines in its own system, usable from a phone and without a monthly fee to a third-party platform.',
+          solution: 'An installable web app with three roles. The owner sees revenue, collects payments, sends announcements and sets up plans; coaches build routines and follow their athletes; members train, track progress and pay from their phone.',
+          result: 'Live at obsidianmed.cl: the gym runs members, billing and routines in one place, and each member sees how long they have left and what to train next.',
+          implementation: 'React 18 with TypeScript and Vite, shipped as a PWA with a service worker and push notifications. Supabase (PostgreSQL with row-level security, auth, storage and Edge Functions) plus scheduled jobs for reminders. Online payments with TUU: the amount is set on the server and the renewal only applies when the signed confirmation arrives. Deployed on Cloudflare Pages.',
+          features: [
+            'Three roles: owner, coach and member',
+            'Dashboard with revenue, retention and upcoming collections',
+            'Online payment and single-use payment links',
+            'Illustrated routines with sets, weights and personal records',
+            'Streaks, missions, trophies, skills and monthly Top 10',
+            'Outdoor cardio with GPS and worked-muscle map',
+            'Personal training: assessments, coach log and PDF reports',
+            'Per-plan contracts, intake form and guardian signature for minors',
+            'Push notifications, leads and day passes',
+            'Excel backup and install-to-phone',
+          ],
+          learnings: 'The hardest part was keeping the important rules (who sees what, how much is charged and when a plan renews) in the database and server, not in the app.',
         },
         // Beast — paused (see content.ts). Uncomment together with its object and ORDER.
         /*
