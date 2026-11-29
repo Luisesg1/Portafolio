@@ -66,6 +66,7 @@ export const projects = [
     device: 'browser' as 'phone' | 'browser',
     screens: ['Inicio', 'Inventario', 'Tickets', 'Personal'] as string[],
     site: false,
+    addedAt: '' as string,
   },
   {
     n: '03',
@@ -94,6 +95,7 @@ export const projects = [
     device: 'browser' as 'phone' | 'browser',
     screens: ['Características', 'Por qué DEFCA', 'Nosotros'] as string[],
     site: false,
+    addedAt: '' as string,
   },
   {
     n: '05',
@@ -124,6 +126,7 @@ export const projects = [
     device: 'browser' as 'phone' | 'browser',
     screens: ['Dashboard', 'Historial', 'Clientes', 'Nueva Cotización', 'Configuración'] as string[],
     site: false,
+    addedAt: '' as string,
   },
   {
     n: '06',
@@ -153,6 +156,11 @@ export const projects = [
     device: 'browser' as 'phone' | 'browser',
     screens: ['Portada', 'Planes', 'Formulario', 'Blog'] as string[],
     site: true,
+    // Fecha en que se subió el proyecto. El badge "NEW" se muestra durante los
+    // 14 días siguientes a esta fecha (ver NEW_BADGE_DAYS en Projects.tsx) y
+    // luego desaparece solo. Al agregar un proyecto nuevo, pon aquí la fecha
+    // de hoy (formato AAAA-MM-DD). Déjalo '' para que no muestre "NEW".
+    addedAt: '2026-11-23' as string,
   },
   // Beast — en pausa: pasará a ser otra app. Para reactivarlo, descomenta este
   // objeto, su item en dict.ts (projects.items, ES y EN) y agrégalo a ORDER en
@@ -187,6 +195,7 @@ export const projects = [
     device: 'phone' as 'phone' | 'browser',
     screens: ['Home', 'Menú', 'Dashboard', 'Coach IA', 'Records'] as string[],
     site: false,
+    addedAt: '' as string,
   },
   */
 ] as const

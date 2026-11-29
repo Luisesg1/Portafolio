@@ -18,6 +18,17 @@ const ORDER = [3, 2, 0, 1] as const
 const displayNum = (originalIndex: number) =>
   String(ORDER.indexOf(originalIndex as (typeof ORDER)[number]) + 1).padStart(2, '0')
 
+// How long the "NEW" badge stays on a freshly added project. Set a project's
+// `addedAt` (YYYY-MM-DD) in content.ts and the badge shows for this many days,
+// then disappears on its own — no manual cleanup needed.
+const NEW_BADGE_DAYS = 14
+const isRecentlyAdded = (addedAt?: string): boolean => {
+  if (!addedAt) return false
+  const t = Date.parse(addedAt)
+  if (Number.isNaN(t)) return false
+  return Date.now() - t < NEW_BADGE_DAYS * 24 * 60 * 60 * 1000
+}
+
 function Mockup({
   accent,
   n,
@@ -149,6 +160,7 @@ export function Projects() {
             const p = projects[oi]
             const it = t.projects.items[oi]
             const num = String(pos + 1).padStart(2, '0')
+            const isNew = isRecentlyAdded(p.addedAt)
             return (
             <article
               key={p.n}
@@ -180,11 +192,18 @@ export function Projects() {
                     </span>
                     <span className="pj__year meta">{p.year}</span>
                   </div>
-                  {p.wip ? (
-                    <span className="pj__wip">{t.projects.wip}</span>
-                  ) : (
-                    <span className="pj__wip pj__wip--live">{t.projects.live}</span>
-                  )}
+                  <div className="pj__badges">
+                    {p.wip ? (
+                      <span className="pj__wip">{t.projects.wip}</span>
+                    ) : (
+                      <span className="pj__wip pj__wip--live">{t.projects.live}</span>
+                    )}
+                    {isNew && (
+                      <span className="pj__new" aria-label={t.projects.newBadge}>
+                        <span className="pj__new-txt">{t.projects.newBadge}</span>
+                      </span>
+                    )}
+                  </div>
                 </Reveal>
 
                 <Reveal delay={0.1}>
