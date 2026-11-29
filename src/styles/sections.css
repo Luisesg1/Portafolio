@@ -368,12 +368,19 @@
   color: var(--ink-45);
   flex: none;
 }
-/* "In development" — reads as metadata, sits on its own line under the meta row */
+/* status + "NEW" sit on their own line under the meta row */
+.pj__badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+/* "In development" / "In production" — reads as metadata */
 .pj__wip {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  margin-top: 12px;
   font-family: var(--font-mono);
   font-size: 10px;
   letter-spacing: 0.16em;
@@ -391,6 +398,70 @@
 .pj__wip--live::before {
   background: #22c55e;
   box-shadow: 0 0 8px rgba(34, 197, 94, 0.7);
+}
+
+/* "NEW" badge — shown on freshly added projects (auto-expires via addedAt).
+   Filled with the project's accent, dark text, a soft pulse and a shine sweep. */
+.pj__new {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--accent, var(--violet));
+  color: #0a0a0a;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  will-change: box-shadow;
+  animation: pjNewPulse 2.6s ease-in-out infinite;
+}
+.pj__new-txt {
+  position: relative;
+  z-index: 1;
+}
+/* diagonal light sweep */
+.pj__new::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.85) 50%,
+    transparent 75%
+  );
+  transform: translateX(-130%);
+  animation: pjNewShine 3s ease-in-out infinite;
+}
+@keyframes pjNewPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent, var(--violet)) 55%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 16px 2px color-mix(in srgb, var(--accent, var(--violet)) 45%, transparent);
+  }
+}
+@keyframes pjNewShine {
+  0% {
+    transform: translateX(-130%);
+  }
+  55%,
+  100% {
+    transform: translateX(230%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pj__new {
+    animation: none;
+  }
+  .pj__new::after {
+    display: none;
+  }
 }
 
 .pj__name {
