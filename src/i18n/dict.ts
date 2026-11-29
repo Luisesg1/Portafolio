@@ -215,7 +215,7 @@ export const dict = {
         },
         {
           title: 'DM Running Coach',
-          desc: 'Web de ventas para un entrenador de running en Chile: el atleta completa un formulario de ingreso, paga en línea y recibe un plan personalizado de 5K o 10K.',
+          desc: 'Web de ventas para un entrenador de running en Chile: el atleta completa un formulario de ingreso, paga en línea y recibe un plan personalizado.',
           role: 'Full Stack Developer',
           problem:
             'Un entrenador de running necesitaba vender y organizar sus asesorías en línea: elegir plan, cobrar y recibir la información de cada atleta sin depender de mensajes sueltos ni planillas.',
@@ -605,7 +605,7 @@ export const dict = {
         },
         {
           title: 'DM Running Coach',
-          desc: 'Sales website for a running coach in Chile: the athlete fills in an intake form, pays online and gets a personalized 5K or 10K plan.',
+          desc: 'Sales website for a running coach in Chile: the athlete fills in an intake form, pays online and gets a personalized plan.',
           role: 'Full Stack Developer',
           problem:
             'A running coach needed to sell and organize his coaching online: choose a plan, get paid and receive each athlete’s information without relying on scattered messages or spreadsheets.',

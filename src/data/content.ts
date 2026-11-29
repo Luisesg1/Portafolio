@@ -129,7 +129,7 @@ export const projects = [
     n: '06',
     title: 'DM Running Coach',
     category: 'Client Web',
-    desc: 'Web de ventas para un entrenador de running en Chile: el atleta completa un formulario de ingreso, paga en línea y recibe un plan personalizado de 5K o 10K.',
+    desc: 'Web de ventas para un entrenador de running en Chile: el atleta completa un formulario de ingreso, paga en línea y recibe un plan personalizado.',
     tech: ['Next.js', 'TypeScript', 'Supabase'],
     accent: 'var(--lime)',
     year: '2026',
@@ -144,6 +144,7 @@ export const projects = [
     repo: '' as string,
     demo: 'https://www.diegomarianocoach.com' as string,
     images: [
+      '/projects/dm-portada.webp',
       '/projects/dm-1.webp',
       '/projects/dm-2.webp',
       '/projects/dm-3.webp',
@@ -151,7 +152,7 @@ export const projects = [
     ] as string[],
     wip: false,
     device: 'browser' as 'phone' | 'browser',
-    screens: ['Portada', 'Planes', 'Formulario', 'Blog'] as string[],
+    screens: ['Resumen', 'Portada', 'Planes', 'Formulario', 'Blog'] as string[],
     site: true,
   },
   {
