@@ -157,6 +157,7 @@ export const projects = [
     device: 'browser' as 'phone' | 'browser',
     screens: ['Resumen', 'Portada', 'Planes', 'Formulario', 'Blog'] as string[],
     site: true,
+    addedAt: '2026-11-23' as string,
   },
   {
     n: '07',
@@ -182,7 +183,6 @@ export const projects = [
       '/projects/obsidian-2.webp',
       '/projects/obsidian-5.webp',
       '/projects/obsidian-3.webp',
-      '/projects/obsidian-6.webp',
       '/projects/obsidian-7.webp',
       '/projects/obsidian-10.webp',
       '/projects/obsidian-4.webp',
@@ -190,7 +190,7 @@ export const projects = [
     ] as string[],
     wip: false,
     device: 'browser' as 'phone' | 'browser',
-    screens: ['Panel', 'En el celular', 'Alumnos', 'Ficha del alumno', 'Pagos en línea', 'Ejercicios', 'Personalizados', 'Progreso y pago', 'Progreso', 'Logros'] as string[],
+    screens: ['Panel', 'En el celular', 'Alumnos', 'Ficha del alumno', 'Pagos en línea', 'Personalizados', 'Progreso y pago', 'Progreso', 'Logros'] as string[],
     site: true,
     // Fecha en que se subió el proyecto. El badge "NEW" se muestra durante los
     // 14 días siguientes a esta fecha (ver NEW_BADGE_DAYS en Projects.tsx) y
