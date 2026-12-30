@@ -11,10 +11,10 @@ import { notify } from '../lib/track'
 // only opens on click — load its chunk on demand to keep the initial bundle lean.
 const CaseStudy = lazy(() => import('./CaseStudy').then((m) => ({ default: m.CaseStudy })))
 
-// Display order (indices into `projects`) — lead with the shipped, in-production
-// flagship. Data arrays stay in their canonical order so dict copy stays aligned
+// Display order (indices into `projects`) — lead with the newest
+// project (Parina), then the shipped client work. Data arrays stay in their canonical order so dict copy stays aligned
 // by index; only the rendered order and the shown number derive from this.
-const ORDER = [4, 3, 5, 2, 0, 1] as const
+const ORDER = [5, 4, 3, 2, 0, 1] as const
 const displayNum = (originalIndex: number) =>
   String(ORDER.indexOf(originalIndex as (typeof ORDER)[number]) + 1).padStart(2, '0')
 
