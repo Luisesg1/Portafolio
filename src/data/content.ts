@@ -198,6 +198,39 @@ export const projects = [
     // de hoy (formato AAAA-MM-DD). Déjalo '' para que no muestre "NEW".
     addedAt: '2026-11-23' as string,
   },
+  {
+    n: '08',
+    title: 'Parina',
+    category: 'Open Data',
+    desc: 'Buscador de datos oficiales de Chile: escribes una pregunta y responde con la cifra, su fecha y el enlace a la fuente.',
+    tech: ['SvelteKit', 'Open Data', 'Cloudflare'],
+    accent: 'var(--parina)',
+    year: '2026',
+    role: 'Co-creator',
+    stack: ['SvelteKit', 'Cloudflare'],
+    problem:
+      'Los datos de Chile son públicos, pero están repartidos en los sitios de decenas de instituciones. Una sola pregunta puede obligar a abrir varias planillas, entender cómo está hecha cada una y sacar las cuentas a mano.',
+    solution:
+      'Una web donde preguntas con tus palabras. Parina elige las fuentes, junta los datos aunque vengan de instituciones distintas y responde con la cifra, su fecha y el enlace al documento original. Si el dato no existe, lo dice y ofrece alternativas oficiales.',
+    result:
+      'En desarrollo: el sitio ya está publicado con respuestas de ejemplo hechas con datos reales, comparador y una página por cada una de las 345 comunas. Las preguntas libres llegan con el lanzamiento, y hay lista de espera.',
+    repo: '' as string,
+    demo: 'https://parina.cl' as string,
+    images: [
+      '/projects/parina-1.webp',
+      '/projects/parina-2.webp',
+      '/projects/parina-3.webp',
+      '/projects/parina-4.webp',
+      '/projects/parina-5.webp',
+      '/projects/parina-6.webp',
+      '/projects/parina-7.webp',
+    ] as string[],
+    wip: true,
+    device: 'browser' as 'phone' | 'browser',
+    screens: ['Inicio', 'Respuesta', 'Cómo funciona', 'Comparador', 'Comunas', 'Ficha de comuna', 'Fuentes'] as string[],
+    site: true,
+    addedAt: '2026-12-30' as string,
+  },
   // Beast — en pausa: pasará a ser otra app. Para reactivarlo, descomenta este
   // objeto, su item en dict.ts (projects.items, ES y EN) y agrégalo a ORDER en
   // Projects.tsx. Las imágenes beast-*.webp se conservan en public/projects/.
@@ -238,7 +271,7 @@ export const projects = [
 
 /** Real, non-fabricated portfolio signals. No fake client counts or metrics. */
 export const metrics = [
-  { label: 'Projects Built', value: '05', sub: 'Real, built end-to-end' },
+  { label: 'Projects Built', value: '06', sub: 'Real, built end-to-end' },
   { label: 'Focus', value: 'FULL', sub: 'Stack — front to back' },
   { label: 'Since', value: '2026', sub: 'Ingeniería · INACAP' },
   { label: 'Mode', value: 'BUILD', sub: 'Create · Learn · Iterate' },
