@@ -264,6 +264,19 @@ export function Projects() {
                         <span>GitHub</span>
                       </a>
                     )}
+                    {'coauthor' in p && (
+                      <a
+                        className="pj__repo"
+                        href={p.coauthor.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cursor="link"
+                        aria-label={`GitHub: ${p.coauthor.name}`}
+                      >
+                        <Github size={15} strokeWidth={1.6} aria-hidden />
+                        <span>{p.coauthor.name}</span>
+                      </a>
+                    )}
                   </div>
                 </Reveal>
               </div>

@@ -424,6 +424,19 @@ export function CaseStudy({
                         {labels.viewRepo}
                       </a>
                     )}
+                    {'coauthor' in project && (
+                      <a
+                        className="cs__link"
+                        href={project.coauthor.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cursor="link"
+                        aria-label={`GitHub: ${project.coauthor.name}`}
+                      >
+                        <Github size={16} strokeWidth={1.6} aria-hidden />
+                        {project.coauthor.name}
+                      </a>
+                    )}
                   </div>
                 )}
               </div>
