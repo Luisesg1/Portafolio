@@ -213,7 +213,7 @@ export const projects = [
     solution:
       'Una web donde preguntas con tus palabras. Parina elige las fuentes, junta los datos aunque vengan de instituciones distintas y responde con la cifra, su fecha y el enlace al documento original. Si el dato no existe, lo dice y ofrece alternativas oficiales.',
     result:
-      'En desarrollo: el sitio ya está publicado con respuestas de ejemplo hechas con datos reales, comparador y una página por cada una de las 345 comunas. Las preguntas libres llegan con el lanzamiento, y hay lista de espera.',
+      'En producción en parina.cl: el sitio está publicado con respuestas de ejemplo hechas con datos reales, comparador y una página por cada una de las 345 comunas. Las preguntas libres llegan con el lanzamiento, y hay lista de espera.',
     repo: '' as string,
     demo: 'https://parina.cl' as string,
     images: [
@@ -225,7 +225,7 @@ export const projects = [
       '/projects/parina-6.webp',
       '/projects/parina-7.webp',
     ] as string[],
-    wip: true,
+    wip: false,
     device: 'browser' as 'phone' | 'browser',
     screens: ['Inicio', 'Respuesta', 'Cómo funciona', 'Comparador', 'Comunas', 'Ficha de comuna', 'Fuentes'] as string[],
     site: true,

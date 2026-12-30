@@ -265,7 +265,7 @@ export const dict = {
           role: 'Cocreador, junto a José Sepúlveda Pino',
           problem: 'Los datos de Chile son públicos, pero están repartidos en los sitios de decenas de instituciones. Una sola pregunta puede obligar a abrir varias planillas, entender cómo está hecha cada una y sacar las cuentas a mano.',
           solution: 'Una web donde preguntas con tus palabras. Parina elige las fuentes, junta los datos aunque vengan de instituciones distintas y responde con la cifra, su fecha y el enlace al documento original. Si el dato no existe, lo dice y ofrece alternativas oficiales.',
-          result: 'En desarrollo: el sitio ya está publicado con respuestas de ejemplo hechas con datos reales, comparador y una página por cada una de las 345 comunas. Las preguntas libres llegan con el lanzamiento, y hay lista de espera.',
+          result: 'En producción en parina.cl: el sitio está publicado con respuestas de ejemplo hechas con datos reales, comparador y una página por cada una de las 345 comunas. Las preguntas libres llegan con el lanzamiento, y hay lista de espera.',
           implementation: 'Sitio en SvelteKit detrás de Cloudflare. Cruza datos de instituciones como el INE, el Banco Central, ChileCompra y el Ministerio de Salud, y los muestra sobre un mapa de Chile. Los correos de la lista de espera se guardan en un servidor propio en Chile, en una base sin dirección pública y con copia diaria.',
           features: [
             'Respuestas con cifra, fecha y enlace a la fuente',
@@ -675,7 +675,7 @@ export const dict = {
           role: 'Co-creator, with José Sepúlveda Pino',
           problem: 'Chile\'s data is public, but it is scattered across the websites of dozens of institutions. A single question can mean opening several spreadsheets, working out how each one is built and doing the math by hand.',
           solution: 'A website where you ask in your own words. Parina picks the sources, joins the data even when it comes from different institutions, and answers with the figure, its date and a link to the original document. If the data does not exist, it says so and offers official alternatives.',
-          result: 'In development: the site is already live with sample answers built on real data, a comparison tool and a page for each of the 345 communes. Open questions arrive at launch, and there is a waitlist.',
+          result: 'Live at parina.cl, with sample answers built on real data, a comparison tool and a page for each of the 345 communes. Open questions arrive at launch, and there is a waitlist.',
           implementation: 'A SvelteKit site behind Cloudflare. It combines data from institutions such as INE, the Central Bank, ChileCompra and the Ministry of Health, and shows it on a map of Chile. Waitlist emails are stored on the team\'s own server in Chile, in a database with no public address and a daily backup.',
           features: [
             'Answers with figure, date and source link',
